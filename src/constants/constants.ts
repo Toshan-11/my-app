@@ -1,0 +1,42 @@
+export const Users=[
+     {
+    id: 1,
+    username: "Anika Sharma",
+    email: "anika.sharma@example.com",
+    address: "56 Rose Street, Delhi, India",
+    facebook: "https://facebook.com/anika.sharma",
+    image: "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=400&h=400&fit=crop",
+  },
+  {
+    id: 2,
+    username: "Mohamed Ali",
+    email: "mohamed.ali@example.com",
+    address: "22 Nile Road, Cairo, Egypt",
+    facebook: "https://facebook.com/mohamed.ali",
+    image: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400&h=400&fit=crop",
+  },
+  {
+    id: 3,
+    username: "Sophia Lee",
+    email: "sophia.lee@example.com",
+    address: "88 Maple Avenue, Seoul, South Korea",
+    facebook: "https://facebook.com/sophia.lee",
+    image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop",
+  },
+  {
+    id: 4,
+    username: "Liam Smith",
+    email: "liam.smith@example.com",
+    address: "101 River Street, London, UK",
+    facebook: "https://facebook.com/liam.smith",
+    image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&h=400&fit=crop",
+  },
+  {
+    id: 5,
+    username: "Emma Johnson",
+    email: "emma.johnson@example.com",
+    address: "45 Sunset Blvd, Los Angeles, USA",
+    facebook: "https://facebook.com/emma.johnson",
+    image: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400&h=400&fit=crop",
+  },
+]
